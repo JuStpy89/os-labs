@@ -1,0 +1,10 @@
+{
+    "max_parallel": 2,
+    "jobs": [
+        { "id": 10, "command": "echo start", "deps": [] },
+        { "id": 20, "command": "sleep 1; echo 1", "deps": [10] },
+        { "id": 30, "command": "sleep 1; echo 2", "deps": [10] },
+        { "id": 40, "command": "sleep 1; echo 3", "deps": [10] },
+        { "id": 50, "command": "echo end", "deps": [20, 30, 40] }
+    ]
+}
